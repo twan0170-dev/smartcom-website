@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>MCD4740 Week 12 Lab</title>
+  <meta name="robots" content="noindex,nofollow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartCom Website</title>
+
+  <!-- favicon -->
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <!-- ============================================ -->
+    <!--                 Navigation                   -->
+    <!-- ============================================ -->
+    <header id="cs-navigation">
+     <div class="cs-container">
+        <!--Nav Logo-->
+        <!--Logo is turned white in the css with a filter on dark mode-->
+        <a href="index.html" class="cs-logo" aria-label="back to home">
+         <img src="assets/images/logo.png" 
+         alt="SmartCom Logo" width="210" height="auto" decoding="async">
+         <span class="logo-text">SmartCom</span>
+        </a>
+        <!--Navigation List-->
+         <nav class="cs-nav" role="navigation">
+            <!--Mobile Nav Toggle-->
+            <button class="cs-toggle" aria-label="mobile menu toggle">
+                <div class="cs-box" aria-hidden="true">
+                    <span class="cs-line cs-line1" aria-hidden="true"></span>
+                    <span class="cs-line cs-line2" aria-hidden="true"></span>
+                    <span class="cs-line cs-line3" aria-hidden="true"></span>
+                </div>
+            </button>
+            <!-- We need a wrapper div so we can set a fixed height on the cs-ul in case the nav list gets too long from too many dropdowns being opened and needs to have an overflow scroll. This wrapper acts as the background so it can go the full height of the screen and not cut off any overflowing nav items while the cs-ul stops short of the bottom of the screen, which keeps all nav items in view no matter how mnay there are-->
+            <div class="cs-ul-wrapper">
+                <ul id="cs-expanded" class="cs-ul" aria-expanded="false">
+                    <li class="cs-li">
+                        <a href="" class="cs-li-link cs-active">
+                            Home
+                        </a>
+                    </li>
+                    <li class="cs-li">
+                        <a href="" class="cs-li-link">
+                            About
+                        </a>
+                    </li>
+                    <!--Copy and paste this cs-dropdown list item and replace any .cs-li with this cs-dropdown group to make a new dropdown and it will work-->
+                    <li class="cs-li cs-dropdown" tabindex="0">
+                        <span class="cs-li-link">
+                            Services
+                            <img class="cs-drop-icon" src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Icons/down-gold.svg" alt="dropdown icon" width="15" height="15" decoding="async" aria-hidden="true">
+                        </span>
+                        <ul class="cs-drop-ul">
+                            <li class="cs-drop-li">
+                                <a href="" class="cs-li-link cs-drop-link">Repair Service</a>
+                            </li>
+                            <li class="cs-drop-li">
+                                <a href="" class="cs-li-link cs-drop-link">Trade-In</a>
+                            </li>
+                            <li class="cs-drop-li">
+                                <a href="" class="cs-li-link cs-drop-link">Custom Build</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="cs-li">
+                        <a href="" class="cs-li-link">
+                            Reviews
+                        </a>
+                    </li>
+                    <li class="cs-li">
+                        <a href="" class="cs-li-link">
+                            Contact
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            </nav>
+            <div class="cs-contact-group">
+            <a href="tel:+84 1985 33 999" class="cs-phone">
+                <img class="cs-phone-icon" src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Icons/phone-1a.svg" alt="logo" width="24" height="24" aria-hidden="true" decoding="async">
+                +86 3 9553 6199
+            </a>
+            <div class="cs-social">
+                <a href="" class="cs-social-link">
+                    <img class="cs-social-icon" src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Images/Icons/facebook-1a.svg" alt="logo" width="12" height="12" aria-hidden="true" decoding="async">
+                </a>
+                <a href="" class="cs-social-link">
+                    <img class="cs-social-icon" src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Images/Icons/twitter-1a.svg" alt="logo" width="12" height="12" aria-hidden="true" decoding="async">
+                </a>
+                <a href="" class="cs-social-link">
+                    <img class="cs-social-icon" src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Images/Icons/instagram1a.svg" alt="logo" width="12" height="12" aria-hidden="true" decoding="async">
+                </a>
+                <a href="" class="cs-social-link">
+                    <img class="cs-social-icon" src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Images/Icons/youtube1a.svg" alt="logo" width="12" height="12" aria-hidden="true" decoding="async">
+                </a>
+            </div>
+            </div>
+            </div>
+
+
+    </header>
+    </header>
+
+<main>
+    <section id="section1">
+    <!-- ============================================ -->
+    <!--                     Hero                     -->
+    <!-- ============================================ -->
+    <section id="hero-1946">
+    <div class="cs-container">
+        <div class="cs-content">
+            <h2 class="cs-title">Save Big On Quality Preowned Tech</h2>
+            <div class="cs-flex">
+                <p class="cs-text">Discover the best laptops, desktops, and accessories tailored for study, work, and gaming.</p>
+                <a href="" class="cs-button-solid">Shop Now</a>
+            </div>
+        </div>
+        <picture class="cs-picture">
+            <source media="(min-width: 601px)" srcset="assets/images/4.png">
+            <source media="(max-width: 600px)" srcset="assets/images/4.png">
+            <img decoding="async" src="assets/images/4.png" alt="SmartCom site" width="1280" height="510">
+        </picture>
+        <ul class="cs-card-group">
+            <li class="cs-item">
+                <picture class="cs-icon-picture">
+                 <img class="cs-icon" src="assets/images/laptop.png" alt="laptop Icon" width="40" height="40">
+                </picture>
+                <!-- Text Grouped For Flexbox-->
+                <div class="cs-text-group">
+                    <h3 class="cs-h3">Laptop</h3>
+                    <p class="cs-item-text">Portable and powerful laptops for study, work, and entertainment.</p>
+                </div>
+            </li>
+            <li class="cs-item">
+                <picture class="cs-icon-picture">
+                <img class="cs-icon" src="assets/images/PCbox.png" alt="PC Box Icon" width="40" height="40">
+                </picture>
+                <!-- Text Grouped For Flexbox-->
+                <div class="cs-text-group">
+                    <h3 class="cs-h3">PC Box</h3>
+                    <p class="cs-item-text">Reliable desktop towers designed for performance and flexibility.</p>
+                </div>
+            </li>
+            <li class="cs-item">
+                <picture class="cs-icon-picture">
+                    <img class="cs-icon" src="assets/images/Monitor.png" alt="Monitor Icon" width="40" height="40">
+                </picture>
+                <!-- Text Grouped For Flexbox-->
+                <div class="cs-text-group">
+                    <h3 class="cs-h3">Monitor</h3>
+                    <p class="cs-item-text">High-resolution monitors delivering sharp visuals and smooth performance.</p>
+                </div>
+            </li>
+            <li class="cs-item">
+                <picture class="cs-icon-picture">
+                    <img class="cs-icon" src="assets/images/earphone.png" alt="earphone Icon" width="40" height="40">
+                </picture>
+                <!-- Text Grouped For Flexbox-->
+                <div class="cs-text-group">
+                    <h3 class="cs-h3">Accessories</h3>
+                    <p class="cs-item-text">Keyboards, mice, headsets, and more to complete your setup.</p>
+                </div>
+            </li>
+        </ul>
+    </div>
+    </section>
+    </section>
+
+    <section id="section2">
+    <!-- ============================================ -->
+    <!--                 Promotions                   -->
+    <!-- ============================================ -->
+    <section id="promotions-1567">
+    <div class="cs-container">
+        <ul class="cs-card-group">
+            <li class="cs-item">
+                <picture class="cs-background">
+                    <!--Mobile Image-->
+                    <source media="(max-width: 600px)" srcset="assets/images/2.png">
+                    <!--Tablet and above Image-->
+                    <source media="(min-width: 601px)" srcset="assets/images/2.png">
+                    <img loading="lazy" decoding="async" src="assets/images/2.png" alt="room" width="630" height="354">
+                </picture>
+                <div class="cs-content">
+                    <span class="cs-tag">Study, work, and game for less</span>
+                    <h2 class="cs-h2">Up to 30% Off</h2>
+                    <a href="" class="cs-button-solid">Shop Now</a>
+                </div>
+            </li>
+            <li class="cs-item">
+                <picture class="cs-background">
+                    <!--Mobile Image-->
+                    <source media="(max-width: 600px)" srcset="assets/images/3.png">
+                    <!--Tablet and above Image-->
+                    <source media="(min-width: 601px)" srcset="assets/images/3.png">
+                    <img loading="lazy" decoding="async" src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Images/MISC/room2.jpg" alt="room" width="630" height="354">
+                </picture>
+                <div class="cs-content">
+                    <span class="cs-tag">Get bonus gear when you buy selected products.</span>
+                    <h2 class="cs-h2">Free Accessories</h2>
+                    <a href="" class="cs-button-solid">Shop Now</a>
+                </div>
+            </li>
+        </ul>
+    </div>
+    </section>
+    </section>
+
+    <section id="section3">
+    <!-- ============================================ -->
+    <!--                     Video                    -->
+    <!-- ============================================ -->
+    <section id="video-1314">
+    <a href="" class="cs-big-link">
+        <!--Background Image-->
+        <picture class="cs-background">
+            <source media="(min-width: 1024px)" srcset="assets/images/5.png">
+            <source media="(min-width: 601px)" srcset="assets/images/5.png">
+            <source media="(max-width: 600px)" srcset="assets/images/5.png">
+            <img aria-hidden="true" loading="lazy" decoding="async" src="assets/images/5.png" alt="meeting" width="1920" height="750">
+        </picture>
+        <span class="hero-kicker">Let’s go!</span>
+        <!--Play Icon-->
+        <picture class="cs-picture">
+            <img class="cs-link-icon" aria-hidden="true" loading="lazy" decoding="async" src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Icons/tax-play.svg" alt="play icon" width="24" height="24">
+        </picture>
+    </a>
+    </section>
+    </section>
+
+    <section id="section4">
+    <!-- ============================================ -->
+    <!--                 Why Choose                   -->
+    <!-- ============================================ -->
+    <section id="why-choose-289">
+    <div class="cs-container">
+
+        <ul class="cs-card-group">
+            <li class="cs-item">
+                <img class="cs-icon" aria-hidden="true" loading="lazy" decoding="async" src="https://csimg.nyc3.digitaloceanspaces.com/Why-Choose/award.svg" alt="icon" width="48" height="48">
+                <h3 class="cs-h3">Quality Guarantee</h3>
+                <p class="cs-item-text">
+                    All laptops and accessories are carefully tested to ensure performance and reliability.
+                </p>
+            </li>
+            <li class="cs-item">
+                <img class="cs-icon" aria-hidden="true" loading="lazy" decoding="async" src="https://csimg.nyc3.digitaloceanspaces.com/Why-Choose/sheild-black.svg" alt="icon" width="40" height="48">
+                <h3 class="cs-h3">Secure Payment</h3>
+                <p class="cs-item-text">
+                    Shop with confidence using trusted and safe payment methods.
+                </p>
+            </li>
+            <li class="cs-item">
+                <img class="cs-icon" aria-hidden="true" loading="lazy" decoding="async" src="https://csimg.nyc3.digitaloceanspaces.com/Why-Choose/call.svg" alt="icon" width="48" height="48">
+                <h3 class="cs-h3">24/7 Support</h3>
+                <p class="cs-item-text">
+                    Get assistance anytime with our dedicated customer service team.
+                </p>
+            </li>
+        </ul>
+    </div>
+    </section>
+    </section>
+</main>
+
+    <footer id="cs-footer">
+    <!-- ============================================ -->
+    <!--                   Footer                     -->
+    <!-- ============================================ -->
+    <footer id="cs-footer-1292">
+    <div class="cs-container">      
+        <!-- Logo Group -->
+        <div class="cs-logo-group">
+            <a aria-label="go back to home" class="cs-logo" href="">
+                <img class="cs-logo-img" aria-hidden="true" loading="lazy" decoding="async" src="assets/images/logo.png" alt="logo" width="240" height="32">
+            </a>
+            <p class="cs-text">
+                We provide affordable second-hand computers and accessories, helping students and professionals save more.
+            </p>
+            <a href="mailto:info@mail.com" class="cs-link">
+                <img class="cs-link-icon" aria-hidden="true" loading="lazy" decoding="async" src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Icons/construction-mail.svg" alt="icon" width="24" height="24">
+                sales@smartcom.com.au
+            </a>
+        </div>
+        <!-- Links -->
+        <ul class="cs-nav">
+            <li class="cs-nav-li">
+                <span class="cs-header">Products</span>
+            </li>
+            <li class="cs-nav-li">
+                <a class="cs-nav-link" href="">Laptop</a>
+            </li>
+            <li class="cs-nav-li">
+                <a class="cs-nav-link" href="">PC Box</a>
+            </li>
+            <li class="cs-nav-li">
+                <a class="cs-nav-link" href="">Monitor</a>
+            </li>
+            <li class="cs-nav-li">
+                <a class="cs-nav-link" href="">Accessories</a>
+            </li>
+        </ul>
+        <ul class="cs-nav">
+            <li class="cs-nav-li">
+                <span class="cs-header">About</span>
+            </li>
+            <li class="cs-nav-li">
+                <a class="cs-nav-link" href="">About us</a>
+            </li>
+            <li class="cs-nav-li">
+                <a class="cs-nav-link" href="">Benefits</a>
+            </li>
+            <li class="cs-nav-li">
+                <a class="cs-nav-link" href="">Team</a>
+            </li>
+            <li class="cs-nav-li">
+                <a class="cs-nav-link" href="">Career</a>
+            </li>
+        </ul>
+        <ul class="cs-nav">
+            <li class="cs-nav-li">
+                <span class="cs-header">Contact</span>
+            </li>
+            <li class="cs-nav-li">
+                <a class="cs-nav-link" href="">Facebook</a>
+            </li>
+            <li class="cs-nav-li">
+                <a class="cs-nav-link" href="">Instagram</a>
+            </li>
+            <li class="cs-nav-li">
+                <a class="cs-nav-link" href="">LinkedIn</a>
+            </li>
+        </ul>
+        <ul class="cs-nav">
+            <li class="cs-nav-li">
+                <span class="cs-header">Help</span>
+            </li>
+            <li class="cs-nav-li">
+                <a class="cs-nav-link" href="">FAQ</a>
+            </li>
+            <li class="cs-nav-li">
+                <a class="cs-nav-link" href="">Contact us</a>
+            </li>
+        </ul>
+    </div>
+    <div class="cs-bottom">
+        <span class="cs-copyright">Copyright© 2025. 
+            <a class="cs-copyright-link" href="">SmartCom.</a>
+            All Rights Reserved.
+        </span>
+        <a href="" class="cs-copyright-link">Terms of Service</a>
+        <a href="" class="cs-copyright-link">Privacy Policy</a>
+    </div>
+    <!--Floating Cirlces-->
+    <div class="cs-floater" aria-hidden="true"></div>
+    </footer>
+    </footer>
+
+  <!-- JS  -->
+  <script src="js/script.js" defer></script>
+</body>
+</html>
